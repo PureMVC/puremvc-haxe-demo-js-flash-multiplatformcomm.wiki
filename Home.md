@@ -10,5 +10,6 @@ This demo illustrates the use of haXe to cross-compile an application for Flash 
 Production - [Version 1.1](https://github.com/PureMVC/puremvc-haxe-demo-js-flash-multiplatformcomm/blob/master/version.txt)
 
 ## Platforms / Technologies
-* [Cocoa Touch / UIKit](http://en.wikipedia.org/wiki/Cocoa_Touch)
-* [Objective C](http://en.wikipedia.org/wiki/Objective_c)
+* [Haxe](http://en.wikipedia.org/wiki/Haxe)
+* [Flash](http://en.wikipedia.org/wiki/Adobe_Flash)
+* JavaScript
